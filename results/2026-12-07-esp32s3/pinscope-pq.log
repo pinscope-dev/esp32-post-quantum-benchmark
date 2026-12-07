@@ -1,0 +1,21 @@
+I (4002) pinscope: kem task: 1684 bytes of stack never used
+I (4131) pinscope: kem task: 1684 bytes of stack never used
+I (4134) pinscope: handshake: 314 ms in all, 129 ms of it from the first message on
+MEASURE mode=pinscope-pq round=1 ok=1 connect_ms=353 free_before=270892 held=4796 peak=29072 lowest_before=270540 lowest=241820 largest_block=225280 frag_kb=0
+I (3946) pinscope: kem task: 1680 bytes of stack never used
+I (4073) pinscope: kem task: 1600 bytes of stack never used
+I (4076) pinscope: handshake: 311 ms in all, 126 ms of it from the first message on
+MEASURE mode=pinscope-pq round=2 ok=1 connect_ms=402 free_before=270876 held=4864 peak=29076 lowest_before=270532 lowest=241800 largest_block=225280 frag_kb=0
+I (3956) pinscope: kem task: 1680 bytes of stack never used
+I (4094) pinscope: kem task: 1680 bytes of stack never used
+I (4097) pinscope: handshake: 323 ms in all, 138 ms of it from the first message on
+MEASURE mode=pinscope-pq round=3 ok=1 connect_ms=402 free_before=270876 held=4812 peak=29072 lowest_before=270532 lowest=241804 largest_block=225280 frag_kb=0
+I (3953) pinscope: kem task: 1600 bytes of stack never used
+I (4266) pinscope: kem task: 1600 bytes of stack never used
+I (4269) pinscope: handshake: 498 ms in all, 313 ms of it from the first message on
+MEASURE mode=pinscope-pq round=4 ok=1 connect_ms=564 free_before=270680 held=4616 peak=31000 lowest_before=270532 lowest=239680 largest_block=225280 frag_kb=0
+I (3931) pinscope: kem task: 1680 bytes of stack never used
+I (4059) pinscope: kem task: 1680 bytes of stack never used
+I (4061) pinscope: handshake: 313 ms in all, 128 ms of it from the first message on
+MEASURE mode=pinscope-pq round=5 ok=1 connect_ms=402 free_before=270668 held=4632 peak=28880 lowest_before=270532 lowest=241788 largest_block=225280 frag_kb=0
+MEASURE done

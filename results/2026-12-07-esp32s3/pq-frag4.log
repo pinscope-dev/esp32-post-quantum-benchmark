@@ -1,0 +1,35 @@
+I (4081) measure: heap cut into 4 KB pieces: 125644 free, largest block 4096
+E (4373) pinscope: no memory for the post-quantum handshake
+E (5766) pinscope: no memory for the post-quantum handshake
+E (8248) pinscope: no memory for the post-quantum handshake
+E (12533) pinscope: no memory for the post-quantum handshake
+E (21716) pinscope: no memory for the post-quantum handshake
+MEASURE mode=pinscope-pq round=1 ok=0 connect_ms=15002 free_before=123244 held=4872 peak=9000 lowest_before=10844 lowest=10844 largest_block=4096 frag_kb=4
+I (3668) measure: heap cut into 4 KB pieces: 125824 free, largest block 4096
+E (3959) pinscope: no memory for the post-quantum handshake
+E (5344) pinscope: no memory for the post-quantum handshake
+E (7933) pinscope: no memory for the post-quantum handshake
+E (13127) pinscope: no memory for the post-quantum handshake
+MEASURE mode=pinscope-pq round=2 ok=0 connect_ms=15002 free_before=123424 held=4856 peak=8856 lowest_before=11024 lowest=11024 largest_block=4096 frag_kb=4
+I (3629) measure: heap cut into 4 KB pieces: 125788 free, largest block 4096
+E (4017) pinscope: no memory for the post-quantum handshake
+E (5321) pinscope: no memory for the post-quantum handshake
+E (7828) pinscope: no memory for the post-quantum handshake
+E (12623) pinscope: no memory for the post-quantum handshake
+MEASURE mode=pinscope-pq round=3 ok=0 connect_ms=15014 free_before=123424 held=4864 peak=8872 lowest_before=11024 lowest=11024 largest_block=4096 frag_kb=4
+E (22346) pinscope: no memory for the post-quantum handshake
+I (3630) measure: heap cut into 4 KB pieces: 125788 free, largest block 4096
+E (3923) pinscope: no memory for the post-quantum handshake
+E (5394) pinscope: no memory for the post-quantum handshake
+E (7776) pinscope: no memory for the post-quantum handshake
+E (12863) pinscope: no memory for the post-quantum handshake
+E (21345) pinscope: no memory for the post-quantum handshake
+MEASURE mode=pinscope-pq round=4 ok=0 connect_ms=15002 free_before=123424 held=5068 peak=9196 lowest_before=10988 lowest=10988 largest_block=4096 frag_kb=4
+I (3625) measure: heap cut into 4 KB pieces: 125824 free, largest block 4096
+E (4116) pinscope: no memory for the post-quantum handshake
+E (5401) pinscope: no memory for the post-quantum handshake
+E (7992) pinscope: no memory for the post-quantum handshake
+E (12574) pinscope: no memory for the post-quantum handshake
+E (21657) pinscope: no memory for the post-quantum handshake
+MEASURE mode=pinscope-pq round=5 ok=0 connect_ms=15052 free_before=123424 held=5108 peak=9216 lowest_before=11024 lowest=11024 largest_block=4096 frag_kb=4
+MEASURE done

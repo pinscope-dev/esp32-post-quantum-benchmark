@@ -1,0 +1,30 @@
+{
+  "pinscope": {
+    "image": 793408,
+    "static": 40212
+  },
+  "pinscope-pq": {
+    "image": 806608,
+    "static": 40228
+  },
+  "tls13": {
+    "image": 895744,
+    "static": 37900
+  },
+  "tls12": {
+    "image": 895744,
+    "static": 37900
+  },
+  "pq-frag16": {
+    "image": 806880,
+    "static": 41508
+  },
+  "pq-frag8": {
+    "image": 806880,
+    "static": 41508
+  },
+  "pq-frag4": {
+    "image": 806880,
+    "static": 41508
+  }
+}

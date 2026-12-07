@@ -1,0 +1,26 @@
+I (3669) measure: heap cut into 16 KB pieces: 133544 free, largest block 16384
+I (3964) pinscope: kem task: 1680 bytes of stack never used
+I (4087) pinscope: kem task: 1680 bytes of stack never used
+I (4089) pinscope: handshake: 307 ms in all, 122 ms of it from the first message on
+MEASURE mode=pinscope-pq round=1 ok=1 connect_ms=356 free_before=131144 held=4648 peak=28908 lowest_before=18828 lowest=18828 largest_block=16384 frag_kb=16
+I (3630) measure: heap cut into 16 KB pieces: 133724 free, largest block 16384
+I (3940) pinscope: kem task: 1692 bytes of stack never used
+I (4059) pinscope: kem task: 1612 bytes of stack never used
+I (4062) pinscope: handshake: 303 ms in all, 119 ms of it from the first message on
+MEASURE mode=pinscope-pq round=2 ok=1 connect_ms=352 free_before=131324 held=4812 peak=29072 lowest_before=19008 lowest=19008 largest_block=16384 frag_kb=16
+I (3658) measure: heap cut into 16 KB pieces: 133516 free, largest block 16384
+I (3953) pinscope: kem task: 1692 bytes of stack never used
+I (4078) pinscope: kem task: 1692 bytes of stack never used
+I (4081) pinscope: handshake: 310 ms in all, 124 ms of it from the first message on
+MEASURE mode=pinscope-pq round=3 ok=1 connect_ms=354 free_before=131116 held=4628 peak=28916 lowest_before=18800 lowest=18800 largest_block=16384 frag_kb=16
+I (3625) measure: heap cut into 16 KB pieces: 133516 free, largest block 16384
+I (3935) pinscope: kem task: 1692 bytes of stack never used
+I (4096) pinscope: kem task: 1692 bytes of stack never used
+I (4099) pinscope: handshake: 347 ms in all, 162 ms of it from the first message on
+MEASURE mode=pinscope-pq round=4 ok=1 connect_ms=414 free_before=131116 held=4604 peak=29028 lowest_before=18800 lowest=18800 largest_block=16384 frag_kb=16
+I (3784) measure: heap cut into 16 KB pieces: 133724 free, largest block 16384
+I (4078) pinscope: kem task: 1692 bytes of stack never used
+I (4197) pinscope: kem task: 1692 bytes of stack never used
+I (4199) pinscope: handshake: 303 ms in all, 118 ms of it from the first message on
+MEASURE mode=pinscope-pq round=5 ok=1 connect_ms=352 free_before=131084 held=4564 peak=28988 lowest_before=19008 lowest=19008 largest_block=16384 frag_kb=16
+MEASURE done

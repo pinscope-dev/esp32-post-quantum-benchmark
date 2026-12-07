@@ -1,0 +1,96 @@
+{
+  "target": "esp32s3",
+  "variants": {
+    "pinscope": {
+      "connected": 5,
+      "rounds": 5,
+      "connect_ms": 352,
+      "handshake_ms": 271,
+      "held": 4796,
+      "peak": 11316,
+      "free_before": 270892,
+      "largest_block": 225280,
+      "kem_stack_spare": null,
+      "image": 793408,
+      "static": 40212
+    },
+    "pinscope-pq": {
+      "connected": 5,
+      "rounds": 5,
+      "connect_ms": 402,
+      "handshake_ms": 314,
+      "held": 4796,
+      "peak": 29072,
+      "free_before": 270876,
+      "largest_block": 225280,
+      "kem_stack_spare": 1600,
+      "image": 806608,
+      "static": 40228
+    },
+    "tls13": {
+      "connected": 5,
+      "rounds": 5,
+      "connect_ms": 761,
+      "handshake_ms": null,
+      "held": 33028,
+      "peak": 38144,
+      "free_before": 273372,
+      "largest_block": 196608,
+      "kem_stack_spare": null,
+      "image": 895744,
+      "static": 37900
+    },
+    "tls12": {
+      "connected": 5,
+      "rounds": 5,
+      "connect_ms": 783,
+      "handshake_ms": null,
+      "held": 29564,
+      "peak": 36420,
+      "free_before": 273372,
+      "largest_block": 196608,
+      "kem_stack_spare": null,
+      "image": 895744,
+      "static": 37900
+    },
+    "pq-frag16": {
+      "connected": 5,
+      "rounds": 5,
+      "connect_ms": 354,
+      "handshake_ms": 307,
+      "held": 4628,
+      "peak": 28988,
+      "free_before": 131116,
+      "largest_block": 16384,
+      "kem_stack_spare": 1612,
+      "image": 806880,
+      "static": 41508
+    },
+    "pq-frag8": {
+      "connected": 5,
+      "rounds": 5,
+      "connect_ms": 377,
+      "handshake_ms": 309,
+      "held": 4804,
+      "peak": 29072,
+      "free_before": 127072,
+      "largest_block": 8192,
+      "kem_stack_spare": 1600,
+      "image": 806880,
+      "static": 41508
+    },
+    "pq-frag4": {
+      "connected": 0,
+      "rounds": 5,
+      "connect_ms": null,
+      "handshake_ms": null,
+      "held": 4872,
+      "peak": 9000,
+      "free_before": 123424,
+      "largest_block": 4096,
+      "kem_stack_spare": null,
+      "image": 806880,
+      "static": 41508
+    }
+  }
+}

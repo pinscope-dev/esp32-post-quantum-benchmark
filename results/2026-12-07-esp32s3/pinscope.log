@@ -1,0 +1,11 @@
+I (4067) pinscope: handshake: 270 ms in all, 100 ms of it from the first message on
+MEASURE mode=pinscope round=1 ok=1 connect_ms=352 free_before=270908 held=4796 peak=13108 lowest_before=270556 lowest=257800 largest_block=225280 frag_kb=0
+I (4036) pinscope: handshake: 271 ms in all, 100 ms of it from the first message on
+MEASURE mode=pinscope round=2 ok=1 connect_ms=352 free_before=270892 held=4812 peak=11316 lowest_before=270548 lowest=259576 largest_block=225280 frag_kb=0
+I (4058) pinscope: handshake: 271 ms in all, 100 ms of it from the first message on
+MEASURE mode=pinscope round=3 ok=1 connect_ms=352 free_before=270892 held=4812 peak=11548 lowest_before=270548 lowest=259344 largest_block=225280 frag_kb=0
+I (4003) pinscope: handshake: 271 ms in all, 100 ms of it from the first message on
+MEASURE mode=pinscope round=4 ok=1 connect_ms=347 free_before=270688 held=4624 peak=11124 lowest_before=270548 lowest=259564 largest_block=225280 frag_kb=0
+I (4043) pinscope: handshake: 270 ms in all, 98 ms of it from the first message on
+MEASURE mode=pinscope round=5 ok=1 connect_ms=341 free_before=270688 held=4644 peak=11108 lowest_before=270548 lowest=259580 largest_block=225280 frag_kb=0
+MEASURE done

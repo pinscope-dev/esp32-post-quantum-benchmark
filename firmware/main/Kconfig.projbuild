@@ -1,0 +1,38 @@
+menu "Measurement"
+
+    config MEASURE_WIFI_SSID
+        string "WiFi SSID"
+        default ""
+
+    config MEASURE_WIFI_PASSWORD
+        string "WiFi password"
+        default ""
+
+    config MEASURE_TLS
+        bool "Measure a TLS connection (mbedTLS) instead of Pinscope"
+        default n
+
+    config MEASURE_TLS12
+        bool "TLS 1.2 instead of 1.3"
+        depends on MEASURE_TLS
+        default n
+
+    config MEASURE_TLS_HOST
+        string "TLS server address"
+        depends on MEASURE_TLS
+        default "192.168.1.10"
+
+    config MEASURE_TLS_PORT
+        int "TLS server port"
+        depends on MEASURE_TLS
+        default 8443
+
+    config MEASURE_FRAG_KB
+        int "Cut the heap into pieces of this many KB first (0: no)"
+        default 0
+
+    config MEASURE_ROUNDS
+        int "Rounds (the board restarts between them)"
+        default 5
+
+endmenu

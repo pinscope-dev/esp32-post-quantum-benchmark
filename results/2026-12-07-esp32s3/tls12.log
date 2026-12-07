@@ -1,0 +1,6 @@
+MEASURE mode=tls1.2 round=1 ok=1 connect_ms=783 free_before=273388 held=29564 peak=37760 lowest_before=273036 lowest=235628 largest_block=196608 frag_kb=0
+MEASURE mode=tls1.2 round=2 ok=1 connect_ms=867 free_before=273372 held=29572 peak=36404 lowest_before=273028 lowest=236968 largest_block=200704 frag_kb=0
+MEASURE mode=tls1.2 round=3 ok=1 connect_ms=935 free_before=273336 held=29508 peak=36332 lowest_before=273028 lowest=237004 largest_block=200704 frag_kb=0
+MEASURE mode=tls1.2 round=4 ok=1 connect_ms=710 free_before=273372 held=29568 peak=37796 lowest_before=273028 lowest=235576 largest_block=196608 frag_kb=0
+MEASURE mode=tls1.2 round=5 ok=1 connect_ms=733 free_before=273372 held=29560 peak=36420 lowest_before=273028 lowest=236952 largest_block=196608 frag_kb=0
+MEASURE done
