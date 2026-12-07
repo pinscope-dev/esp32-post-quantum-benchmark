@@ -43,7 +43,7 @@ The full table, with free heap, largest block, image size and static RAM per var
 
 - **Connect time depends on the network.** In the run above, the Pinscope server and the TLS server were both on the same local network as the board. This repository connects to pinscope.dev over the internet instead, so your connect and handshake times will be longer. The memory numbers do not depend on it.
 - **TLS uses ESP-IDF's defaults:** a 16 KB receive buffer and a 4 KB send buffer. Smaller buffers bring its held memory down, at the cost of servers that send large records.
-- **No post-quantum TLS here.** mbedTLS as ESP-IDF ships it has no ML-KEM in TLS yet, so post-quantum TLS on this board would be the TLS 1.3 row plus ML-KEM's own cost.
+- **No post-quantum TLS here.** mbedTLS in ESP-IDF 5.5 has no ML-KEM in TLS. Espressif's [esp-pqc](https://github.com/espressif/esp-pqc) component (ESP-IDF 6.0, meant for evaluation for now) adds X25519MLKEM768 to TLS 1.3. It is not measured here; expect at least the TLS 1.3 row plus ML-KEM's own cost, and Espressif notes it needs larger TLS buffers. A variant for it is welcome.
 - **What is protected:** recorded traffic stays closed even if X25519 is broken later. The server still proves who it is with X25519, as in TLS with a hybrid key exchange today. A connection with an attacker in the middle on the day itself is not covered by ML-KEM.
 
 ## Run it
