@@ -1,4 +1,4 @@
-# Post-quantum key exchange on an ESP32: what it costs, measured
+# Post-quantum key exchange on the ESP32 series: what it costs, measured
 
 What a connection to a server costs a microcontroller in RAM, flash and time, measured the same way for:
 
@@ -6,7 +6,7 @@ What a connection to a server costs a microcontroller in RAM, flash and time, me
 - **Pinscope, post-quantum handshake:** X25519 and ML-KEM-768 together (`Noise_NKhfs_25519+MLKEM768_ChaChaPoly_SHA256`). ML-KEM comes from [mlkem-native](https://github.com/pq-code-package/mlkem-native).
 - **TLS 1.3 and TLS 1.2 with mbedTLS:** esp-tls as ESP-IDF ships it, with a P-256 certificate pinned in the firmware.
 
-Every variant uses the same firmware, the same board and the same WiFi. The firmware and the scripts are here, so the numbers can be checked on any ESP32.
+Every variant uses the same firmware, the same board and the same WiFi. The firmware and the scripts are here, so the numbers can be checked on any chip of the ESP32 series.
 
 ## Results: ESP32-S3, ESP-IDF 5.5.3, 7 December 2026
 
